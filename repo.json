@@ -1,0 +1,28 @@
+{
+  "repo": "Beelink-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "Beelink Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Beelink Desktop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "beelink"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/零刻Beelink/SER5 MAX",
+      "slug": "beelink-ser5-max-efi",
+      "title_en": "Beelink SER5 MAX",
+      "folder": "Beelink-SER5-MAX",
+      "version": "1.0.8"
+    }
+  ]
+}
