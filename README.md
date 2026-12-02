@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Beelink SER5 MAX** — [EFI Download](https://github.com/ocboot/Beelink-Desktop-Hackintosh-EFI/releases/download/latest/Beelink-SER5-MAX-EFI.7z) · [Details](https://ocboot.com/beelink-ser5-max-efi/)
+- **Beelink SER5 MAX** — [EFI Download](https://github.com/ocboot/Beelink-Desktop-Hackintosh-EFI/releases/download/latest/Beelink-SER5-MAX-EFI.7z) · [Details](https://ocboot.com/beelink-ser5-max-hackintosh-efi/)
 
 ## Installation Guide
 
